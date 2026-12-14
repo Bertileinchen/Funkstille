@@ -209,7 +209,7 @@ class MainActivity : Activity() {
     // ---------- Listen bearbeiten ----------
 
     private fun addPattern(key: String) {
-        ask("Muster hinzufügen", "z. B. 8275 oder 0664 8275", InputType.TYPE_CLASS_PHONE) { v ->
+        ask("Muster hinzufügen", "Ziffernfolge, z. B. 1234", InputType.TYPE_CLASS_PHONE) { v ->
             if (Numbers.canonical(v).isNotEmpty()) {
                 val list = store.entries(key)
                 list.add(Entry(v, v, false))
@@ -350,7 +350,7 @@ class MainActivity : Activity() {
         root.addView(main)
 
         // Listen
-        root.addView(listCard("Sperrliste", "Muster gilt für alle Nummern, die diese Ziffern enthalten (z. B. 8275).", Store.KEY_BLOCK))
+        root.addView(listCard("Sperrliste", "Muster gilt für alle Nummern, die diese Ziffern enthalten.", Store.KEY_BLOCK))
         root.addView(listCard("Whitelist", "Diese Nummern werden nie abgewiesen und haben Vorrang vor der Sperrliste.", Store.KEY_ALLOW))
 
         // Protokoll

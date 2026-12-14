@@ -5,8 +5,8 @@ data class Entry(val label: String, val value: String, val exact: Boolean)
 
 object Numbers {
     /**
-     * Vereinheitlicht Schreibweisen: "0664 8275", "+43 664 8275" und "0043 664 8275"
-     * werden alle zu "436648275". Muster ohne führende 0/+/00 (z. B. "8275") bleiben unverändert.
+     * Vereinheitlicht Schreibweisen: "0660 1234", "+43 660 1234" und "0043 660 1234"
+     * werden alle zu "436601234". Muster ohne führende 0/+/00 (z. B. "1234") bleiben unverändert.
      */
     fun canonical(raw: String): String {
         val hasPlus = raw.trim().startsWith("+")

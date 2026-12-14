@@ -2,7 +2,7 @@
 
 Android-App, die im Urlaub dienstliche Anrufe abweist.
 
-- **Sperrliste:** Muster ("enthält", z. B. `8275` oder `0664 8275`) und Kontakte aus dem Telefonbuch
+- **Sperrliste:** Muster ("enthält": trifft alle Nummern, die die eingegebene Ziffernfolge enthalten) und Kontakte aus dem Telefonbuch
 - **Whitelist:** hat Vorrang vor der Sperrliste
 - **Protokoll:** Liste der abgewiesenen Anrufe
 
